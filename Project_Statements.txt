@@ -1,0 +1,29 @@
+/*
+
+we have to prepare package named "logical codes"
+
+reverse
+palingrome
+factorial
+armstrong
+
+we have to prepare package named "Array Codes" 
+
+Array count palingrome
+Array count prime
+Array armstrong
+Array even
+Array odd
+Array Largest/smallest
+
+
+	
+Mock Project 
+Library-operation-handling
+	books entry
+	bookinfo view
+	bookinfo update
+	bookinfo delete
+	book issue
+	issued -> details 
+*/
